@@ -8,7 +8,7 @@ Este proyecto consiste en desarrollar dos programas en Python para gestionar inf
 
 ## 1. Programación Tradicional
 
-Se utiliza variables y funciones para registrar y mostrar el nombre, la especie y la edad de una mascota. Los datos se ingresan mediante el teclado.
+Se utilizan variables y funciones para registrar y mostrar el nombre, la especie y la edad de una mascota. Los datos se ingresan mediante el teclado.
 
 ## 2. Programación Orientada a Objetos (POO)
 
