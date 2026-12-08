@@ -1,24 +1,22 @@
+# Programa de gestion de mascotas
+# Enfoque: Programacion Tradicional
 
-# Clase que representa una mascota
-class Mascota:
+def registrar_mascota():
+    print("=== REGISTRO DE MASCOTA ===")
 
-    # Constructor de la clase
-    def __init__(self, nombre, especie, edad):
-        self.nombre = nombre
-        self.especie = especie
-        self.edad = edad
+    nombre = input("Ingrese el nombre de la mascota: ")
+    especie = input("Ingrese la especie: ")
+    edad = int(input("Ingrese la edad: "))
 
-    # Metodo para mostrar la informacion
-    def mostrar_informacion(self):
-        print("Nombre:", self.nombre)
-        print("Especie:", self.especie)
-        print("Edad:", self.edad, "años")
+    return nombre, especie, edad
 
-    # Metodo para representar el sonido de la mascota
-    def hacer_sonido(self):
-        if self.especie.lower() == "perro":
-            print(self.nombre, "hace: ¡Guau guau!")
-        elif self.especie.lower() == "gato":
-            print(self.nombre, "hace: ¡Miau miau!")
-        else:
-            print(self.nombre, "hace un sonido.")
+
+def mostrar_mascota(nombre, especie, edad):
+    print("\n=== INFORMACION DE LA MASCOTA ===")
+    print("Nombre:", nombre)
+    print("Especie:", especie)
+    print("Edad:", edad, "años")
+
+
+nombre, especie, edad = registrar_mascota()
+mostrar_mascota(nombre, especie, edad)
